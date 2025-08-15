@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portifolio</title>
+    <link rel="stylesheet" href="visual.css" />
+</head>
+<body>
+    <header>
+        <h1>Pedro Henrique</h1>
+        <p>DEV BACK-END & DATA SCIENTIST</p>
+        <p>Peehp3</p>
+        <nav>
+            <a href="#Sobre">Sobre</a>
+            <a href="#Conhecimentos">Conhecimentos</a>
+            <a href="#Projetos">Projetos</a>
+            <a href="#Contatos">Contatos</a>
+        </nav>
+    </header>
+
+    <section id="Sobre">
+        <h2>Sobre Mim</h2>
+        <p>
+           Sou um desenvolvedor apaixonado por tecnologia e pela resolução de problemas. Atualmente, curso Ciência da Computação e estou no primeiro semestre. Tenho interesse em desenvolvimento full stack, ciência de dados e automação de processos. Estou no início da minha carreira e busco melhoria constante, aprendendo novas ferramentas e linguagens para criar soluções eficientes e inovadoras. Meu objetivo é encontrar meu espaço no mercado de trabalho e contribuir com projetos que façam a diferença.
+        </p>
+    </section>
+
+<section id="Conhecimentos">
+    <h2>Cursos</h2>
+    <div class="card-container cursos-container">
+        <div class="card">
+            <h3>Fundamentos de Python</h3>
+            <p>Finalizado</p>
+        </div>
+        <div class="card">
+            <h3>Introdução a JavaScript</h3>
+            <p>Finalizado</p>
+        </div>
+        <div class="card">
+            <h3>Ciencia da Computação</h3>
+            <p>Cursando</p> 
+            <h6>1°Semestre</h6>  
+             
+        </div>
+    </div>
+</section>
+
+    <section id="Projetos">
+    <h2>Projetos</h2>
+    <div class="card-container">
+        <!-- Card 1 -->
+        <div class="card">
+            <h3>Projeto de Zoom em Imagens com Mouse</h3>
+            <p>Desenvolvi uma ferramenta interativa que permite aplicar zoom em imagens ao passar o cursor do mouse, proporcionando uma experiência visual aprimorada para os usuários. Essa solução foi criada para a Casas Bahia, uma empresa de grande destaque no mercado varejista brasileiro.</p>
+           
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <h3>Automação de Notas Fiscais (NE)</h3>
+            <p>Aqui desenvolvi um programa para Casas Bahia que busca automatizar a impressão de notas fiscais, buscando o número da nota em uma base (Excel) e imprimindo automaticamente. Com essa solução aumentamos a produtividade e reduzimos significativamente erros humanos.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <h3>Ajuste Automático no Estoque</h3>
+            <p>Desenvolvi um projeto que automatiza o ajuste sistêmico de estoque. O sistema busca o código da peça em uma base de dados e realiza o ajuste diretamente no Manhattan Associates. Essa solução minimiza erros e aumenta a produtividade, proporcionando um processo mais fluído e consistente.</p>
+        </div>
+    </div>
+</section>
+
+    <section id="Contatos">
+        <h2>Contato</h2>
+        <p>EMAIL: phproximoo@gmail.com</p>
+        <p>TELEFONE: (11) 98215-4659</p>
+        <p>INSTAGRAM: @peeedrohenri_</p>
+    </section>
+
+    <footer>
+        <p>© 2025 Pedro Henrique. Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        const btnVerMais = document.getElementById('btn-ver-mais');
+        const cardsOcultos = document.getElementById('cards-ocultos');
+
+        btnVerMais.addEventListener('click', function(e) {
+            e.preventDefault();
+
+            if (cardsOcultos.style.display === 'none' || cardsOcultos.style.display === '') {
+                cardsOcultos.style.display = 'block';
+                btnVerMais.textContent = 'Ver menos';
+            } else {
+                cardsOcultos.style.display = 'none';
+                btnVerMais.textContent = 'Ver mais';
+            }
+        });
+    </script>
+</body>
+</html>
